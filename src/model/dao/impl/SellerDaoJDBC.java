@@ -238,12 +238,4 @@ public class SellerDaoJDBC implements SellerDao{
 			DB.closeResultSet(rs);
 		}
 	}
-
-	@Override
-	public void deleteById(Seller id) {
-		// TODO Auto-generated method stub
-		
-	}
-
-	
 }
